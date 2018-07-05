@@ -1,6 +1,6 @@
 Dans cette section, l'attention est portée sur les différentes classes de notre application.
 
-https://lh3.googleusercontent.com/ofd0LrufOiQnneenZIxmbekSDdq4L3OnItlX0FoCeylHji8FhpHP11CBW6r1nnpcRa17p2UWU7ga2bQS9Sag=w968-h960-rw
+![schema](https://lh3.googleusercontent.com/ofd0LrufOiQnneenZIxmbekSDdq4L3OnItlX0FoCeylHji8FhpHP11CBW6r1nnpcRa17p2UWU7ga2bQS9Sag=w968-h960-rw)
 
 Pour chaque fichier, le descriptif présente rapidement le rôle de chacun et ce que font les principales fonctions.
 
