@@ -1,1 +1,0 @@
-Etant donné que 
