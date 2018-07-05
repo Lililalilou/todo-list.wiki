@@ -26,34 +26,34 @@ _Alors le todo ne doit pas être sauvegardé_
 _Et l'utilisateur doit voir un message d'erreur_
 
 
-Given a user enters a value/ When a user confirms the entry/ Then the input is saved.
+Given a user enters a value/ When user confirms the entry/ Then the input is saved.
 
-Given the field is empty/ When a user confirms the entry/ Then there is no processing data.
+Given the field is empty/ When user confirms the entry/ Then there is no processing data.
 
-Given an entry saved in the database/ When a user clicks on the cross/ Then the entry is deleted.
+Given an entry saved in the database/ When user clicks the cross/ Then the entry is deleted.
 
-Given an entry saved in the database/ When a user double-clicks to edit the entry/ Then the focus is on.
+Given an entry saved in the database/ When user double-clicks to edit the entry/ Then the focus is on.
 
-Given a user edits an entry/ When a user confirms the change/ Then the new value is saved.
+Given a user edits an entry/ When user confirms the change/ Then the new value is saved.
 
-Given a user edits an entry/ When a user cancels the change/ Then the previous value is kept.
+Given a user edits an entry/ When user cancels the change/ Then the previous value is kept.
 
-Given the list has items/ When a user clicks on the chevron/ Then all items are marked as completed.
+Given the list has items/ When user clicks the chevron/ Then all items are marked as completed.
 
-Given the list has items/ When a user clicks on the chevron again/ Then all items become active again.
+Given the list has items/ When user clicks the chevron again/ Then all items become active again.
 
-Given the list has items/ When a user checks one entry/ Then only this entry is marked as completed.
+Given the list has items/ When user checks one entry/ Then only this entry is marked as completed.
 
-Given the list has completed items/ When a user clicks on the clear button/ Then completed items are deleted.
+Given the list has completed items/ When user clicks the clear button/ Then completed items are deleted.
 
-Given the list has items/ When a user clicks on a nav button/ Then the render is updated.
+Given the list has items/ When a user click a nav button/ Then the render is updated.
 
 Given the list has items/ When the page is reloaded/ Then it shows the data.
 
 
 ## Ecrire des tests pour ces comportements
 
-Exemple :
+Exemples :
 
     describe("Saving a todo", function() {
         it("should throw an error if the text is over 1000 characters", function() {
@@ -65,4 +65,16 @@ Exemple :
         });
     }); 
 
+    describe("Todo removal", function() {
+        describe("when user clicks the cross", function() {
+            it("should delete the todo from the list", function() {
+                expect(todoRemoving).toBe(true);
+            };
+        });
+        describe("when user clicks the clear button", function() {
+            it("should delete all completed todos", function() {
+                expect(todoRemoving).toBe(true);
+            };
+        });
+    });
 
