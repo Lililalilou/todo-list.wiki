@@ -10,7 +10,7 @@ Au niveau de l’accessibilité, la lisibilité est affectée par le faible cont
 Quant au SEO, si le site n’est pas « mobile friendly » (absence de définition de viewport, contenu plus large que l’écran et texte trop petit pour une adaptabilité mobile), d’autres critères pour le référencement sont remplis, avec la balise head qui contient notamment un titre, une description et des mots-clés.
 
 
-Le site concurrent se distingue de notre application par la multiplicité de fonctionnalités : on peut trier les items, créer de nouvelles listes, drag et dropper les items, associer un item à une date butoir etc.
+Le site concurrent se distingue de notre application par la multiplicité de fonctionnalités : on peut trier les items, créer de nouvelles listes et catégories, drag et dropper les items, associer un item à une date butoir etc.
 
 
 En vue d’un éventuel « scaling » de notre application, il faudrait faire un effort sur le SEO, parce qu’il manque les meta tags : viewport et description. Aussi, comme le site concurrent, il faudrait accentuer le contraste de couleurs ainsi que s’assurer de décrire les contenus de manière appropriée.
