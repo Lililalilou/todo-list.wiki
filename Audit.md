@@ -12,10 +12,12 @@ Selon les critères de la Progressive Web App Checklist, le site ne serait ni ra
 
 Au niveau de l’accessibilité, la lisibilité est affectée par le faible contraste des couleurs. Aussi, comme certains contenus ne sont pas décrits (images sans titre, champs de formulaire sans étiquette), ils ne peuvent être facilement compris par les outils d’assistance technologique. Néanmoins, certaines bonnes pratiques sont suivies : les liens ont des titres cohérents, les tableaux définissent une balise th et la structure des listes est telle qu’elles peuvent être annoncées par des liseuses d’écran.
 
-## SEO global
+### SEO global
 
 Quant au SEO, si le site n’est pas « mobile friendly » (absence de définition de viewport, contenu plus large que l’écran et texte trop petit pour une adaptabilité mobile), d’autres critères pour le référencement sont remplis, avec la balise head qui contient notamment un titre, une description et des mots-clés.
 
+
+## Conclusion
 
 Le site concurrent se distingue de notre application par la multiplicité de fonctionnalités : on peut trier les items, créer de nouvelles listes et catégories, drag et dropper les items, associer un item à une date butoir etc.
 
