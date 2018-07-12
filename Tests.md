@@ -53,17 +53,7 @@ Given the list has items/ When the page is reloaded/ Then it shows the data.
 
 ## Ecrire des tests pour ces comportements
 
-Exemples :
-
-    describe("Saving a todo", function() {
-        it("should throw an error if the text is over 1000 characters", function() {
-            todo.length = 1200;
-
-            expect(function() {
-                todo.save();
-            }).toThrowError("text is too long");
-        });
-    }); 
+Exemples : 
 
     describe("Todo removal", function() {
         describe("when user clicks the cross", function() {
